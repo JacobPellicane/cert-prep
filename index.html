@@ -1,27 +1,152 @@
 <!DOCTYPE html>
-<html>
-
-<head> 
-    <meta charset="UTF-8">
-    <meta name="description" context="My Certifaction Practice"> 
-    <meta name="keywords" context=""HTML, CSS, Certiport exam">
-    <meta name="author" context="Luna R.">
-    <meta name="viewport" context="width=device-width, initial-scale=1.0">
-    <title>Luna R Practice Cert</title>
-    <link rel="icon" type="image/png" href=""favicon.png">
-
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ivan — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-    <nav>
-        <a href="Domain 1/MusicStore1/11a-scrpits.html"> Domain 1</a>
-        <a href="Domain 2/MusicStore2/21a-index.html"> Domain 2</a>
-        <a href="Domain 3/MusicStore3/31b-index.html">Domain 3</a>
-        <a href="Domain 4/Student/MusicStore4/index.html">Domain 4</a>
-        <a href="Domain 5/MusicStore5/54a-index.html">Domain 5</a>
-        <a href="Domain 6/index.html">Domain 6</a>
-    </nav>
-    <h1>Luna R Cert Prep</h1>
-    <p> What I have leanred in html so far is how to create a heading/ subheading and changing
-         the size of them. I also learned how to write basic text like </p>
+  <main>
+    <!-- HOME PAGE -->
+    <section id="home" class="page" aria-labelledby="home-heading">
+      <div class="hero">
+        <div class="eyebrow">Portfolio</div>
+        <h1 id="home-heading">
+          Hi, I'm <span class="highlight-red">Ivan</span>. I build
+          <span class="highlight-purple">fast, useful</span> digital products.
+        </h1>
+        <p>
+          I'm a developer and creator focused on clean interfaces, practical tools, and
+          reliable web experiences. Explore my recent projects, learn more about my background,
+          or get in touch.
+        </p>
+        <div class="cta-group">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a class="btn btn-secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS PAGE -->
+    <section id="projects" class="page" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
+      <p class="section-subtitle">Selected work and experiments I've built.</p>
+      <div class="grid">
+        <article class="card">
+          <div>
+            <h3>TaskFlow CLI &amp; Board</h3>
+            <p>A lightweight task tracker with keyboard shortcuts, local storage sync, and instant filtering.</p>
+            <div class="tags">
+              <span class="tag red">HTML &amp; CSS</span>
+              <span class="tag">Web UI</span>
+            </div>
+          </div>
+          <a class="card-link" href="#contact">Request Demo →</a>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>WeatherPulse Dashboard</h3>
+            <p>Responsive weather and air-quality dashboard featuring hourly trends and location search.</p>
+            <div class="tags">
+              <span class="tag red">Responsive</span>
+              <span class="tag">Dashboard</span>
+            </div>
+          </div>
+          <a class="card-link" href="#contact">Request Demo →</a>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>Markdown Notes Vault</h3>
+            <p>Fast browser-based note layout with clear structure, tags, and clean typography.</p>
+            <div class="tags">
+              <span class="tag red">Design System</span>
+              <span class="tag">Notes</span>
+            </div>
+          </div>
+          <a class="card-link" href="#contact">Request Demo →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ABOUT ME PAGE -->
+    <section id="about" class="page" aria-labelledby="about-heading">
+      <h2 id="about-heading">About Me</h2>
+      <p class="section-subtitle">A bit about who I am and how I work.</p>
+      <div class="about-layout">
+        <div class="about-text">
+          <p>
+            I'm Ivan, a builder who enjoys turning complex ideas into clear, intuitive web
+            interfaces. Whether I'm structuring layouts or refining spacing and contrast, I care
+            about thoughtful details and clean markup.
+          </p>
+          <p>
+            Outside of building projects, I like exploring visual systems, reading technical
+            articles, and collaborating on practical problems with small teams.
+          </p>
+        </div>
+        <div class="skills-box">
+          <h3>Core Skills</h3>
+          <ul class="skills-list">
+            <li>Semantic HTML</li>
+            <li>Modern CSS</li>
+            <li>Grid &amp; Flexbox</li>
+            <li>Responsive UI</li>
+            <li>Accessibility</li>
+            <li>Design Systems</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTS PAGE -->
+    <section id="contact" class="page" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contacts</h2>
+      <p class="section-subtitle">Have a project or question? Send a message.</p>
+      <div class="contact-grid">
+        <form action="mailto:ivan@example.com" method="post" enctype="text/plain">
+          <div>
+            <label for="name">Your Name</label>
+            <input id="name" name="name" type="text" placeholder="Alex Rivera" required />
+          </div>
+          <div>
+            <label for="email">Your Email</label>
+            <input id="email" name="email" type="email" placeholder="alex@example.com" required />
+          </div>
+          <div>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell Ivan about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+
+        <div class="contact-info">
+          <h3>Direct Channels</h3>
+          <p><strong>Email:</strong> <a href="mailto:ivan@example.com">ivan@example.com</a></p>
+          <p><strong>GitHub:</strong> <a href="https://github.com" target="_blank" rel="noopener noreferrer">github.com/ivan</a></p>
+          <p><strong>LinkedIn:</strong> <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">linkedin.com/in/ivan</a></p>
+          <p><strong>Location:</strong> Available for remote work</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <header>
+    <div class="nav-container">
+      <a href="#home" class="brand">Ivan<span>.</span></a>
+      <nav aria-label="Primary Navigation">
+        <a class="nav-link" href="#home">Home</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#about">About Me</a>
+        <a class="nav-link" href="#contact">Contacts</a>
+      </nav>
+    </div>
+  </header>
+
+  <footer>
+    &copy; 2026 Ivan. Built with HTML and CSS only.
+  </footer>
 </body>
 </html>
